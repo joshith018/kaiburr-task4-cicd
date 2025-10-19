@@ -26,4 +26,4 @@ You can view the pipeline's configuration files and successful runs at the follo
 
 Here is the screenshot of the successful pipeline run, as required by the task.
 
-![GitHub Actions CI Pipeline Success](httpsGas-your-screenshot-link-here.png)
+![GitHub Actions CI Pipeline Success](https://github.com/joshith018/kaiburr-task1-backend/blob/main/Screenshot%202025-10-20%20014743.png)
